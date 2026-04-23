@@ -1,0 +1,954 @@
+{
+  "locale": "pt-BR",
+  "animals": [
+    {
+      "id": "dog",
+      "emoji": "🐶",
+      "displayName": "cachorro",
+      "names": ["cachorro", "cachorrinho", "cão", "cachorra", "dog"],
+      "facts": [
+        "Meu faro é mil vezes melhor que o do humano.",
+        "Eu consigo aprender a sentar, dar a pata e buscar a bolinha.",
+        "Dizem que eu sou o melhor amigo do ser humano.",
+        "Eu balanço o rabinho quando fico feliz.",
+        "Eu faço au-au!"
+      ]
+    },
+    {
+      "id": "cat",
+      "emoji": "🐱",
+      "displayName": "gato",
+      "names": ["gato", "gatinho", "gata", "bichano", "cat"],
+      "facts": [
+        "Eu enxergo muito bem no escuro e quase sempre caio em pé.",
+        "Eu gosto de subir em lugares altos para observar tudo.",
+        "Eu ronrono quando estou contente.",
+        "Eu adoro dormir e brincar com novelos de lã.",
+        "Eu faço miau!"
+      ]
+    },
+    {
+      "id": "mouse",
+      "emoji": "🐭",
+      "displayName": "rato",
+      "names": ["rato", "ratinho", "camundongo", "ratazana"],
+      "facts": [
+        "Meus dentinhos da frente nunca param de crescer.",
+        "Eu sou pequenino e passo por buraquinhos minúsculos.",
+        "Eu adoro queijo e grãos.",
+        "Sou parecido com o Mickey nos desenhos.",
+        "Eu tenho um rabinho fininho e comprido."
+      ]
+    },
+    {
+      "id": "hamster",
+      "emoji": "🐹",
+      "displayName": "hamster",
+      "names": ["hamster", "hamsterzinho"],
+      "facts": [
+        "Eu guardo comida nas minhas bochechas enormes.",
+        "Eu moro numa gaiolinha com serragem e rodinha.",
+        "Eu sou pequeno e fofo, parecido com um ratinho gordinho.",
+        "Eu gosto de correr na rodinha à noite.",
+        "Sou um bichinho de estimação peludo e muito fofo."
+      ]
+    },
+    {
+      "id": "rabbit",
+      "emoji": "🐰",
+      "displayName": "coelho",
+      "names": ["coelho", "coelhinho", "coelha", "lebre"],
+      "facts": [
+        "Minhas patas de trás são bem fortes para eu pular longe.",
+        "Eu tenho orelhas bem compridas.",
+        "Eu adoro comer cenoura.",
+        "Eu trago ovinhos coloridos na Páscoa.",
+        "Eu pulo, pulo, pulo o tempo todo!"
+      ]
+    },
+    {
+      "id": "fox",
+      "emoji": "🦊",
+      "displayName": "raposa",
+      "names": ["raposa", "raposinha"],
+      "facts": [
+        "Dizem que eu sou o bicho mais esperto da floresta.",
+        "Eu tenho um rabo bem peludo e o focinho pontudo.",
+        "Eu pareço um cachorrinho laranja.",
+        "No Pequeno Príncipe, eu viro amiga do menino.",
+        "Sou laranja, espertinha e vivo na floresta."
+      ]
+    },
+    {
+      "id": "bear",
+      "emoji": "🐻",
+      "displayName": "urso",
+      "names": ["urso", "ursinho", "ursa"],
+      "facts": [
+        "Eu durmo o inverno inteiro numa toca.",
+        "Eu sou forte e grandão, e adoro mel.",
+        "Eu pesco peixes no rio com a pata.",
+        "O Pooh é o mais famoso de todos nós.",
+        "Muitas crianças me abraçam de pelúcia."
+      ]
+    },
+    {
+      "id": "panda",
+      "emoji": "🐼",
+      "displayName": "panda",
+      "names": ["panda", "pandinha", "panda-gigante"],
+      "facts": [
+        "Eu moro nas montanhas da China.",
+        "Eu como bambu o dia inteirinho.",
+        "Eu sou um tipo de urso.",
+        "Tenho manchas pretas nos olhinhos como óculos.",
+        "Sou preto e branco e bem fofo!"
+      ]
+    },
+    {
+      "id": "koala",
+      "emoji": "🐨",
+      "displayName": "coala",
+      "names": ["coala", "koala"],
+      "facts": [
+        "Eu carrego meu filhote numa bolsinha, igual ao canguru.",
+        "Eu moro na Austrália.",
+        "Eu durmo mais de vinte horas por dia.",
+        "Eu só como folhas de uma árvore chamada eucalipto.",
+        "Eu vivo agarradinho nos troncos das árvores."
+      ]
+    },
+    {
+      "id": "tiger",
+      "emoji": "🐯",
+      "displayName": "tigre",
+      "names": ["tigre", "tigrinho", "tigresa"],
+      "facts": [
+        "Eu sou o maior de todos os felinos.",
+        "Eu caço sozinho na floresta.",
+        "Eu sou parente do gato, mas bem grandão.",
+        "Eu faço um rugido bem forte.",
+        "Sou laranja com listras pretas."
+      ]
+    },
+    {
+      "id": "lion",
+      "emoji": "🦁",
+      "displayName": "leão",
+      "names": ["leão", "leao", "leoa", "leãozinho"],
+      "facts": [
+        "Eu moro na savana da África em grupos chamados alcateia.",
+        "Meu rugido pode ser ouvido bem de longe.",
+        "Eu sou o rei das selvas.",
+        "Tenho uma juba bem peluda na cabeça.",
+        "Sou amarelo e dourado, um felino enorme."
+      ]
+    },
+    {
+      "id": "cow",
+      "emoji": "🐮",
+      "displayName": "vaca",
+      "names": ["vaca", "vaquinha", "boi", "touro"],
+      "facts": [
+        "Eu tenho quatro estômagos para digerir o capim.",
+        "O leite que vocês tomam vem de mim.",
+        "Eu moro na fazenda e pasto o dia inteiro.",
+        "Eu faço muuu!",
+        "Sou branca com manchas pretas na maioria das vezes."
+      ]
+    },
+    {
+      "id": "pig",
+      "emoji": "🐷",
+      "displayName": "porco",
+      "names": ["porco", "porquinho", "porca", "leitão"],
+      "facts": [
+        "Sou um dos bichos mais inteligentes da fazenda.",
+        "Eu adoro tomar banho de lama para me refrescar.",
+        "Eu moro num chiqueiro.",
+        "No conto dos três porquinhos eu construo uma casa.",
+        "Sou rosinha, gordinho e faço oinc oinc!"
+      ]
+    },
+    {
+      "id": "frog",
+      "emoji": "🐸",
+      "displayName": "sapo",
+      "names": ["sapo", "sapinho", "rã", "perereca"],
+      "facts": [
+        "Quando eu nasço, eu sou um girino e vivo na água.",
+        "Minha língua grudenta pega mosquitinhos no ar.",
+        "Eu tenho patas grandes e dou pulos enormes.",
+        "Num conto de fadas, eu viro príncipe com um beijinho.",
+        "Sou verde e o meu som é o coaxo."
+      ]
+    },
+    {
+      "id": "monkey",
+      "emoji": "🐵",
+      "displayName": "macaco",
+      "names": ["macaco", "macaquinho", "macaca", "mico"],
+      "facts": [
+        "Eu uso as mãos e os pés para pegar as coisas.",
+        "Eu moro nas árvores da floresta.",
+        "Eu pulo de galho em galho.",
+        "Adoro comer banana!",
+        "Sou peludinho e faço muitas caretas engraçadas."
+      ]
+    },
+    {
+      "id": "chicken",
+      "emoji": "🐔",
+      "displayName": "galinha",
+      "names": ["galinha", "galinhazinha", "galo", "frango"],
+      "facts": [
+        "Eu ponho ovinhos todos os dias.",
+        "Eu tenho penas, mas não voo muito alto.",
+        "Eu moro no galinheiro da fazenda.",
+        "Eu como minhocas e milho ciscando no chão.",
+        "Eu faço có-có-ricó!"
+      ]
+    },
+    {
+      "id": "penguin",
+      "emoji": "🐧",
+      "displayName": "pinguim",
+      "names": ["pinguim", "pinguinzinho"],
+      "facts": [
+        "Eu moro em lugares bem gelados como a Antártica.",
+        "Eu tenho penas mas não consigo voar.",
+        "Eu nado super rápido no mar para pegar peixinhos.",
+        "Eu ando gingando, meio desengonçado.",
+        "Sou preto e branco, parece que estou de terninho."
+      ]
+    },
+    {
+      "id": "duck",
+      "emoji": "🦆",
+      "displayName": "pato",
+      "names": ["pato", "patinho", "pata", "marreco"],
+      "facts": [
+        "Eu tenho uma penugem que não deixa a água molhar.",
+        "Meus pés são em forma de remo para nadar.",
+        "Eu moro perto de lagos e lagoinhas.",
+        "Meu bico é chato e amarelinho.",
+        "Eu faço quá quá!"
+      ]
+    },
+    {
+      "id": "eagle",
+      "emoji": "🦅",
+      "displayName": "águia",
+      "names": ["águia", "aguia"],
+      "facts": [
+        "Eu enxergo uma presa lá embaixo mesmo voando bem alto.",
+        "Meu bico e minhas garras são bem afiados.",
+        "Eu caço outros bichos do céu.",
+        "Eu sou símbolo de alguns países e times.",
+        "Sou uma ave bem grande e forte, rainha do céu."
+      ]
+    },
+    {
+      "id": "owl",
+      "emoji": "🦉",
+      "displayName": "coruja",
+      "names": ["coruja", "corujinha"],
+      "facts": [
+        "Eu consigo girar minha cabeça quase toda para trás.",
+        "Eu sou símbolo da sabedoria.",
+        "Eu caço à noite enquanto todo mundo dorme.",
+        "Eu entrego cartas para o Harry Potter.",
+        "Tenho olhos grandões e redondos e faço pi-u!"
+      ]
+    },
+    {
+      "id": "bat",
+      "emoji": "🦇",
+      "displayName": "morcego",
+      "names": ["morcego"],
+      "facts": [
+        "Eu uso som para enxergar no escuro.",
+        "Sou o único mamífero que voa de verdade.",
+        "Eu durmo de cabeça para baixo.",
+        "Eu saio para voar só de noite.",
+        "O Batman se veste parecido comigo!"
+      ]
+    },
+    {
+      "id": "wolf",
+      "emoji": "🐺",
+      "displayName": "lobo",
+      "names": ["lobo", "loba", "lobinho"],
+      "facts": [
+        "Eu vivo em alcateia com minha família.",
+        "Eu uivo para a lua cheia à noite.",
+        "Eu pareço um cachorro selvagem.",
+        "Na história, eu sopro a casa dos três porquinhos.",
+        "O lobo mau tenta pegar a Chapeuzinho Vermelho."
+      ]
+    },
+    {
+      "id": "boar",
+      "emoji": "🐗",
+      "displayName": "javali",
+      "names": ["javali", "porco-do-mato"],
+      "facts": [
+        "Eu sou o primo selvagem e peludo do porco.",
+        "Eu tenho dentes pontudos que saem da boca como presas.",
+        "Eu moro na floresta e faço buraco na terra com o focinho.",
+        "Eu adoro brincar na lama, igual ao porco.",
+        "Sou parecido com o porco, só que peludão e do mato."
+      ]
+    },
+    {
+      "id": "horse",
+      "emoji": "🐴",
+      "displayName": "cavalo",
+      "names": ["cavalo", "cavalinho", "égua", "potro"],
+      "facts": [
+        "Eu durmo em pé a maior parte do tempo.",
+        "Eu corro muito rápido com minhas quatro patas.",
+        "Eu tenho uma crina bonita no pescoço.",
+        "Eu carrego pessoas nas minhas costas.",
+        "Eu relincho e faço clope-clope quando ando!"
+      ]
+    },
+    {
+      "id": "bee",
+      "emoji": "🐝",
+      "displayName": "abelha",
+      "names": ["abelha", "abelhinha"],
+      "facts": [
+        "Eu ajudo a polinizar as flores por aí.",
+        "Eu moro numa colmeia com minhas amigas.",
+        "Eu faço o mel que a gente come.",
+        "Eu tenho listras amarelas e pretas.",
+        "Eu voo e faço zzzzz!"
+      ]
+    },
+    {
+      "id": "caterpillar",
+      "emoji": "🐛",
+      "displayName": "lagarta",
+      "names": ["lagarta", "lagartinha"],
+      "facts": [
+        "Eu vou virar uma borboleta quando crescer.",
+        "Eu passo o dia comendo folhinhas das plantas.",
+        "Eu tenho o corpo compridinho e cheio de patinhas.",
+        "Eu me enrolo num casulo antes de mudar.",
+        "Eu sou verdinha e ando bem devagar pelas folhas."
+      ]
+    },
+    {
+      "id": "butterfly",
+      "emoji": "🦋",
+      "displayName": "borboleta",
+      "names": ["borboleta", "borboletinha"],
+      "facts": [
+        "Antes de ser assim, eu fui uma lagartinha num casulo.",
+        "Minhas asas são coloridas e cheias de desenhos.",
+        "Eu pouso nas flores para tomar o néctar.",
+        "Eu voo de flor em flor no jardim.",
+        "Sou muito bonita com minhas asas coloridas!"
+      ]
+    },
+    {
+      "id": "snail",
+      "emoji": "🐌",
+      "displayName": "caracol",
+      "names": ["caracol", "caramujo", "lesma"],
+      "facts": [
+        "Eu deixo um rastinho brilhante por onde passo.",
+        "Eu carrego minha casinha nas costas.",
+        "Meus olhos ficam na ponta de duas antenas.",
+        "Eu apareço muito depois da chuva.",
+        "Eu sou o bicho mais devagarinho do mundo."
+      ]
+    },
+    {
+      "id": "ladybug",
+      "emoji": "🐞",
+      "displayName": "joaninha",
+      "names": ["joaninha"],
+      "facts": [
+        "Eu como pulgões e ajudo o jardim a ficar saudável.",
+        "Eu sou pequenininha e redondinha.",
+        "Minhas asas ficam escondidas embaixo de uma casinha.",
+        "Dizem que eu dou sorte!",
+        "Sou vermelha com bolinhas pretas."
+      ]
+    },
+    {
+      "id": "ant",
+      "emoji": "🐜",
+      "displayName": "formiga",
+      "names": ["formiga", "formiguinha"],
+      "facts": [
+        "Eu consigo carregar coisas bem mais pesadas que eu.",
+        "Eu ando em filinha com minhas amigas.",
+        "Eu moro num formigueiro debaixo da terra.",
+        "Eu adoro carregar migalha de pão e açúcar.",
+        "Sou pretinha e bem pequenininha."
+      ]
+    },
+    {
+      "id": "cricket",
+      "emoji": "🦗",
+      "displayName": "grilo",
+      "names": ["grilo", "grilinho"],
+      "facts": [
+        "Eu faço música esfregando as asinhas.",
+        "No Pinóquio eu sou a consciência dele.",
+        "Eu canto mais quando a noite está quentinha.",
+        "Eu pulo bem alto como um gafanhoto.",
+        "Eu canto cri-cri-cri à noite."
+      ]
+    },
+    {
+      "id": "spider",
+      "emoji": "🕷️",
+      "displayName": "aranha",
+      "names": ["aranha", "aranhazinha"],
+      "facts": [
+        "Eu tenho oito patinhas.",
+        "Eu teço uma teia grudenta para pegar mosquitinhos.",
+        "Eu não sou um inseto, sou um aracnídeo.",
+        "Um herói usa meu nome e escala paredes.",
+        "Eu faço teia e a cantiga fala de mim subindo pela parede."
+      ]
+    },
+    {
+      "id": "scorpion",
+      "emoji": "🦂",
+      "displayName": "escorpião",
+      "names": ["escorpião", "escorpiao", "lacrau"],
+      "facts": [
+        "Eu tenho um ferrão com veneno na ponta do rabo.",
+        "Eu tenho duas pinças na frente, parecidas com as do caranguejo.",
+        "Eu sou parente da aranha.",
+        "Eu me escondo embaixo de pedras e tijolos.",
+        "Sou um dos signos do zodíaco também."
+      ]
+    },
+    {
+      "id": "turtle",
+      "emoji": "🐢",
+      "displayName": "tartaruga",
+      "names": ["tartaruga", "tartaruguinha", "jabuti", "cágado"],
+      "facts": [
+        "Eu posso viver mais de cem anos.",
+        "Eu carrego minha casinha em cima do casco.",
+        "Eu ando bem devagarinho.",
+        "Algumas de nós vivem no mar e outras na terra.",
+        "Na história, eu ganho a corrida da lebre."
+      ]
+    },
+    {
+      "id": "snake",
+      "emoji": "🐍",
+      "displayName": "cobra",
+      "names": ["cobra", "cobrinha", "serpente"],
+      "facts": [
+        "Eu sinto o cheiro com a língua bifurcada.",
+        "Eu não tenho patas e me arrasto pelo chão.",
+        "Eu troco de pele quando cresço.",
+        "Algumas de nós têm veneno nas presas.",
+        "Eu sou compridona e faço sssss!"
+      ]
+    },
+    {
+      "id": "lizard",
+      "emoji": "🦎",
+      "displayName": "lagarto",
+      "names": ["lagarto", "lagartixa", "lagartinho", "camaleão"],
+      "facts": [
+        "Se alguém segura meu rabo, ele cai e depois eu faço outro.",
+        "Eu subo nas paredes e no teto da casa.",
+        "Eu como moscas e mosquitos.",
+        "Eu sou parente das cobras, mas tenho patinhas.",
+        "Eu apareço na parede da casa no verão."
+      ]
+    },
+    {
+      "id": "trex",
+      "emoji": "🦖",
+      "displayName": "tiranossauro rex",
+      "names": ["tiranossauro", "tiranossauro rex", "t-rex", "trex", "dinossauro", "rex"],
+      "facts": [
+        "Eu vivi há mais de sessenta e cinco milhões de anos.",
+        "Meus bracinhos eram bem pequenininhos.",
+        "Eu tinha dentes enormes e afiados.",
+        "Eu era um dinossauro caçador.",
+        "Eu apareço nos filmes de Jurassic Park!"
+      ]
+    },
+    {
+      "id": "octopus",
+      "emoji": "🐙",
+      "displayName": "polvo",
+      "names": ["polvo", "polvinho"],
+      "facts": [
+        "Eu tenho três corações e meu sangue é azul.",
+        "Eu consigo mudar de cor para me esconder.",
+        "Eu tenho oito bracinhos cheios de ventosas.",
+        "Eu moro no fundo do mar.",
+        "Eu solto tinta preta quando fico com medo."
+      ]
+    },
+    {
+      "id": "squid",
+      "emoji": "🦑",
+      "displayName": "lula",
+      "names": ["lula"],
+      "facts": [
+        "Eu me movo no mar jogando água para trás.",
+        "Eu tenho dez tentáculos.",
+        "Eu solto tinta igual ao polvo para fugir.",
+        "Eu sou parecida com o polvo, mas mais comprida.",
+        "Eu apareço bastante no sushi!"
+      ]
+    },
+    {
+      "id": "crab",
+      "emoji": "🦀",
+      "displayName": "caranguejo",
+      "names": ["caranguejo", "siri"],
+      "facts": [
+        "Eu troco a casca dura quando cresço.",
+        "Eu tenho duas pinças bem fortes na frente.",
+        "Eu ando de ladinho na areia.",
+        "Eu moro na praia e no mangue.",
+        "Eu sou vermelho ou alaranjado."
+      ]
+    },
+    {
+      "id": "shrimp",
+      "emoji": "🦐",
+      "displayName": "camarão",
+      "names": ["camarão", "camarao"],
+      "facts": [
+        "Eu ando para trás dobrando o meu rabinho.",
+        "Eu sou pequeno e moro no mar.",
+        "Eu fico vermelho quando vou cozinhado.",
+        "Muita gente me come em pastel e moqueca.",
+        "Eu sou um bichinho do mar pequenininho e rosadinho."
+      ]
+    },
+    {
+      "id": "lobster",
+      "emoji": "🦞",
+      "displayName": "lagosta",
+      "names": ["lagosta"],
+      "facts": [
+        "Eu posso viver mais de cem anos no fundo do mar.",
+        "Eu sou parecida com um camarão grandão.",
+        "Eu tenho duas pinças enormes.",
+        "Eu fico vermelha quando sou cozinhada.",
+        "Sou um dos pratos chiques dos restaurantes."
+      ]
+    },
+    {
+      "id": "pufferfish",
+      "emoji": "🐡",
+      "displayName": "baiacu",
+      "names": ["baiacu", "peixe-balão"],
+      "facts": [
+        "Quando tomo susto, fico cheio de ar como uma bola.",
+        "Depois que incho, fico com espinhos por todo lado.",
+        "Sou um peixinho do mar.",
+        "Eu pareço uma bola com olhinhos quando fico grande.",
+        "Eu me transformo numa bola espinhenta quando assustado."
+      ]
+    },
+    {
+      "id": "fish",
+      "emoji": "🐠",
+      "displayName": "peixe",
+      "names": ["peixe", "peixinho", "peixe tropical"],
+      "facts": [
+        "Eu respiro embaixo da água com umas aberturas chamadas guelras.",
+        "Eu moro em aquários e recifes coloridos do mar.",
+        "Eu tenho escamas no corpo inteiro.",
+        "Eu nado com as nadadeiras.",
+        "Sou bem colorido e vivo dentro d'água."
+      ]
+    },
+    {
+      "id": "dolphin",
+      "emoji": "🐬",
+      "displayName": "golfinho",
+      "names": ["golfinho", "boto"],
+      "facts": [
+        "Eu sou muito inteligente e converso em cliques e apitos.",
+        "Eu respiro pelo buraquinho em cima da cabeça.",
+        "Eu sou um mamífero que vive no mar.",
+        "Eu adoro brincar e dar saltinhos fora da água.",
+        "Eu sorrio e nado do lado dos barcos na praia."
+      ]
+    },
+    {
+      "id": "whale",
+      "emoji": "🐳",
+      "displayName": "baleia",
+      "names": ["baleia", "baleinha"],
+      "facts": [
+        "Eu sou o maior bicho que existe no planeta.",
+        "Eu não sou peixe, sou mamífera.",
+        "Eu solto um jato de água pelo buraquinho da cabeça.",
+        "Eu canto músicas longas debaixo d'água.",
+        "Sou gigante e moro no oceano."
+      ]
+    },
+    {
+      "id": "shark",
+      "emoji": "🦈",
+      "displayName": "tubarão",
+      "names": ["tubarão", "tubarao"],
+      "facts": [
+        "Meus dentes caem e nascem outros a vida toda.",
+        "Eu sinto uma gotinha de sangue bem longe na água.",
+        "Minha barbatana aparece em cima da água quando eu nado.",
+        "Eu sou o caçador mais famoso do mar.",
+        "Eu tenho muitos dentes afiados e assusto no filme!"
+      ]
+    },
+    {
+      "id": "crocodile",
+      "emoji": "🐊",
+      "displayName": "crocodilo",
+      "names": ["crocodilo", "jacaré", "jacare", "aligátor"],
+      "facts": [
+        "Meus dentes caem e nascem outros a vida inteira.",
+        "Eu fico quietinho na água, só com os olhos de fora.",
+        "Eu tenho a pele dura como couro e o focinho comprido.",
+        "Eu abro uma bocona cheia de dentes.",
+        "Sou verde e pareço um lagarto bem grandão."
+      ]
+    },
+    {
+      "id": "leopard",
+      "emoji": "🐆",
+      "displayName": "leopardo",
+      "names": ["leopardo", "onça", "onça-pintada", "onca", "jaguar"],
+      "facts": [
+        "Eu arrasto minha comida para cima da árvore para comer em paz.",
+        "Eu sou um caçador muito rápido e silencioso.",
+        "Eu sou parecido com o tigre e com o leão.",
+        "Sou um felino amarelo com pintinhas pretas.",
+        "Sou parecido com um gato bem grandão cheio de manchas."
+      ]
+    },
+    {
+      "id": "zebra",
+      "emoji": "🦓",
+      "displayName": "zebra",
+      "names": ["zebra", "zebrinha"],
+      "facts": [
+        "Minhas listras são únicas, igual a digital do humano.",
+        "Eu sou parente do cavalo.",
+        "Eu moro na savana da África em grupos.",
+        "Eu tenho crina em pé no pescoço.",
+        "Sou preta e branca toda listradinha."
+      ]
+    },
+    {
+      "id": "gorilla",
+      "emoji": "🦍",
+      "displayName": "gorila",
+      "names": ["gorila"],
+      "facts": [
+        "Eu bato no peito quando quero mostrar quem manda.",
+        "Eu sou o maior macaco que existe.",
+        "Eu moro nas florestas da África.",
+        "Eu ando apoiado nos punhos das mãos.",
+        "Sou um macacão preto bem forte."
+      ]
+    },
+    {
+      "id": "orangutan",
+      "emoji": "🦧",
+      "displayName": "orangotango",
+      "names": ["orangotango"],
+      "facts": [
+        "Meu nome quer dizer 'homem da floresta'.",
+        "Meus braços são bem compridos para balançar nas árvores.",
+        "Eu moro nas florestas da Ásia.",
+        "Eu construo uma cama nova todo dia lá no alto.",
+        "Sou um macaco laranja grandão."
+      ]
+    },
+    {
+      "id": "elephant",
+      "emoji": "🐘",
+      "displayName": "elefante",
+      "names": ["elefante", "elefantinho"],
+      "facts": [
+        "Eu consigo pegar coisinhas pequenas com a ponta da tromba.",
+        "Eu tenho uma memória ótima e não esqueço nada.",
+        "Eu sou o maior bicho da terra firme.",
+        "Minhas orelhas são enormes e me refrescam.",
+        "Eu tenho uma tromba comprida e dois grandes dentes pra fora."
+      ]
+    },
+    {
+      "id": "hippo",
+      "emoji": "🦛",
+      "displayName": "hipopótamo",
+      "names": ["hipopótamo", "hipopotamo"],
+      "facts": [
+        "Eu passo o dia dentro da água, só com os olhinhos de fora.",
+        "Minha pele solta um líquido rosa para me proteger do sol.",
+        "Eu tenho uma boca enorme que abre bem grande.",
+        "Eu vivo nos rios da África e sou muito grandão.",
+        "Sou gordinho, cinza e moro dentro do rio."
+      ]
+    },
+    {
+      "id": "rhino",
+      "emoji": "🦏",
+      "displayName": "rinoceronte",
+      "names": ["rinoceronte"],
+      "facts": [
+        "Meu chifre é feito do mesmo material da unha.",
+        "Eu tenho um ou dois chifres no meio do focinho.",
+        "Minha pele é grossa como uma armadura.",
+        "Eu sou pesado e grandão, parente do cavalo.",
+        "Tenho um chifrão enorme na ponta do nariz."
+      ]
+    },
+    {
+      "id": "camel",
+      "emoji": "🐪",
+      "displayName": "camelo",
+      "names": ["camelo", "dromedário", "dromedario"],
+      "facts": [
+        "Eu aguento muitos dias sem beber água.",
+        "Eu guardo gordura na minha corcova para não passar fome.",
+        "Eu moro no deserto.",
+        "Eu carrego pessoas e coisas no meu lombo.",
+        "Eu tenho uma corcova nas costas!"
+      ]
+    },
+    {
+      "id": "giraffe",
+      "emoji": "🦒",
+      "displayName": "girafa",
+      "names": ["girafa", "girafinha"],
+      "facts": [
+        "Minha língua é azul e bem comprida.",
+        "Eu sou o bicho mais alto do mundo.",
+        "Eu como as folhinhas lá do alto das árvores.",
+        "Sou amarela com manchas marrons.",
+        "Eu tenho um pescoço enorme, enorme!"
+      ]
+    },
+    {
+      "id": "kangaroo",
+      "emoji": "🦘",
+      "displayName": "canguru",
+      "names": ["canguru"],
+      "facts": [
+        "Meu filhotinho vive numa bolsinha na minha barriga.",
+        "Eu moro na Austrália.",
+        "Eu tenho patas traseiras bem fortes.",
+        "Eu dou pulos enormes.",
+        "Eu levo o filhotinho numa bolsinha e pulo sem parar."
+      ]
+    },
+    {
+      "id": "sheep",
+      "emoji": "🐑",
+      "displayName": "ovelha",
+      "names": ["ovelha", "ovelhinha", "carneiro"],
+      "facts": [
+        "A lã dos casacos de inverno é feita do meu pelo.",
+        "Eu moro na fazenda em grupos chamados rebanho.",
+        "Eu sou tosquiada uma vez por ano.",
+        "Quando não consigo dormir, as pessoas me contam pulando a cerca.",
+        "Eu sou bem peludinha e faço bééé!"
+      ]
+    },
+    {
+      "id": "goat",
+      "emoji": "🐐",
+      "displayName": "cabra",
+      "names": ["cabra", "bode", "cabrita"],
+      "facts": [
+        "Eu consigo subir em pedras bem altas e íngremes.",
+        "Eu como quase tudo, até pedaço de roupa!",
+        "Meu leite serve para fazer queijinhos.",
+        "Eu tenho uma barbicha no queixo.",
+        "Eu tenho dois chifres e faço méééé!"
+      ]
+    },
+    {
+      "id": "deer",
+      "emoji": "🦌",
+      "displayName": "cervo",
+      "names": ["cervo", "veado", "rena", "alce"],
+      "facts": [
+        "Meus chifres caem e nascem de novo todo ano.",
+        "Eu corro muito rápido pela floresta.",
+        "Meus chifres parecem galhos de árvore.",
+        "Minha prima, a rena, puxa o trenó do Papai Noel.",
+        "Eu pareço um bambi da floresta."
+      ]
+    },
+    {
+      "id": "turkey",
+      "emoji": "🦃",
+      "displayName": "peru",
+      "names": ["peru", "perua"],
+      "facts": [
+        "Eu abro minhas penas do rabo em leque.",
+        "Eu tenho uma pelinha vermelha pendurada na cabeça.",
+        "Sou maior que a galinha.",
+        "Eu sou o prato famoso do Natal e do Ação de Graças.",
+        "Eu faço glu glu!"
+      ]
+    },
+    {
+      "id": "peacock",
+      "emoji": "🦚",
+      "displayName": "pavão",
+      "names": ["pavão", "pavao"],
+      "facts": [
+        "Minhas penas do rabo têm desenhos parecidos com olhinhos.",
+        "Eu abro uma cauda enorme como um leque.",
+        "Eu sou uma ave muito bonita.",
+        "Sou cheio de cores azul, verde e dourado.",
+        "Minha cauda abre como um grande leque colorido."
+      ]
+    },
+    {
+      "id": "parrot",
+      "emoji": "🦜",
+      "displayName": "papagaio",
+      "names": ["papagaio", "arara", "periquito"],
+      "facts": [
+        "Eu uso meu bico forte como uma terceira pata.",
+        "Eu repito as palavras que as pessoas falam.",
+        "Eu sou uma ave bem colorida.",
+        "Eu adoro comer frutinhas.",
+        "Eu falo 'oi' e solto gritinhos engraçados."
+      ]
+    },
+    {
+      "id": "swan",
+      "emoji": "🦢",
+      "displayName": "cisne",
+      "names": ["cisne"],
+      "facts": [
+        "Eu formo um coração quando junto o pescoço com meu parceiro.",
+        "Eu tenho um pescoço comprido em forma de S.",
+        "Eu nado com elegância no lago.",
+        "Na história do patinho feio, no fim viro um desses.",
+        "Eu sou uma ave branquinha bem bonita."
+      ]
+    },
+    {
+      "id": "flamingo",
+      "emoji": "🦩",
+      "displayName": "flamingo",
+      "names": ["flamingo"],
+      "facts": [
+        "Eu fico rosa por causa do que eu como.",
+        "Eu durmo em pé numa perna só.",
+        "Eu tenho as pernas bem compridas e finas.",
+        "Eu vivo em grupo em lagoas rasas.",
+        "Sou uma ave toda rosinha!"
+      ]
+    },
+    {
+      "id": "dove",
+      "emoji": "🕊️",
+      "displayName": "pomba",
+      "names": ["pomba", "pombo", "pombinho"],
+      "facts": [
+        "Antigamente, eu entregava cartas para as pessoas.",
+        "Eu sou símbolo da paz.",
+        "Eu sou a avezinha que aparece nas praças das cidades.",
+        "Eu como milho e sementinhas.",
+        "Eu sou branquinha e apareço nos casamentos."
+      ]
+    },
+    {
+      "id": "raccoon",
+      "emoji": "🦝",
+      "displayName": "guaxinim",
+      "names": ["guaxinim", "mão-pelada"],
+      "facts": [
+        "Eu lavo minha comida na água antes de comer.",
+        "Eu saio de noite e mexo no lixo das casas.",
+        "Meu rabo tem listras pretas e brancas.",
+        "Eu pareço um bandido porque tenho uma máscara preta nos olhos.",
+        "Sou fofinho e mexo em tudo que vejo."
+      ]
+    },
+    {
+      "id": "skunk",
+      "emoji": "🦨",
+      "displayName": "gambá",
+      "names": ["gambá", "gamba", "jaritataca"],
+      "facts": [
+        "Quando levo susto, eu solto um cheiro muito ruim.",
+        "Sou preto com uma listra branca bem grande nas costas.",
+        "Meu rabo é todo peludão.",
+        "Eu saio à noite para procurar comida.",
+        "Eu sou famoso por causa do meu cheiro fedorento!"
+      ]
+    },
+    {
+      "id": "otter",
+      "emoji": "🦦",
+      "displayName": "lontra",
+      "names": ["lontra"],
+      "facts": [
+        "Eu dou as mãozinhas para minha amiga quando durmo na água.",
+        "Eu quebro conchas usando uma pedrinha na barriga.",
+        "Eu moro nos rios e no mar.",
+        "Eu nado e mergulho superbem.",
+        "Sou parecida com uma foquinha peludinha."
+      ]
+    },
+    {
+      "id": "sloth",
+      "emoji": "🦥",
+      "displayName": "preguiça",
+      "names": ["preguiça", "preguica", "bicho-preguiça"],
+      "facts": [
+        "Eu sou o bicho mais lento do mundo.",
+        "Eu moro na floresta e fico pendurada no galho.",
+        "Às vezes cresce mato verdinho no meu pelo.",
+        "Eu durmo quase o dia inteiro.",
+        "Eu sou fofinha e faço tudo bem devagar."
+      ]
+    },
+    {
+      "id": "squirrel",
+      "emoji": "🐿️",
+      "displayName": "esquilo",
+      "names": ["esquilo", "caxinguelê"],
+      "facts": [
+        "Eu guardo nozes e sementes enterradas para o inverno.",
+        "Eu subo nas árvores e pulo de galho em galho.",
+        "Meu rabo é grande e bem peludinho.",
+        "Eu adoro comer castanhas e avelãs.",
+        "Na Era do Gelo, sou aquele que persegue a avelã!"
+      ]
+    },
+    {
+      "id": "hedgehog",
+      "emoji": "🦔",
+      "displayName": "ouriço",
+      "names": ["ouriço", "ourico"],
+      "facts": [
+        "Quando levo susto, eu viro uma bolinha.",
+        "Meu corpo é todo cheio de espinhos.",
+        "Sou pequenininho e pareço um ratinho espinhento.",
+        "Eu como besourinhos e minhoquinhas à noite.",
+        "Sou tipo um cacto vivo, com espinhos por todo lado."
+      ]
+    }
+  ]
+}

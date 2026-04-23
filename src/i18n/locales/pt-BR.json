@@ -1,0 +1,34 @@
+{
+  "app": {
+    "title": "Safari Stars",
+    "subtitle": "O quiz dos animais"
+  },
+  "home": {
+    "welcome": "Oi, explorador!",
+    "description": "Você vai ouvir pistas sobre um bichinho. Escreva o nome dele!",
+    "start": "Começar",
+    "hint": "Toque em começar para a primeira pista"
+  },
+  "quiz": {
+    "factLabel": "Pista {current} de {total}",
+    "inputPlaceholder": "Escreva o nome do animal...",
+    "submit": "Chutar",
+    "listenAgain": "Ouvir de novo",
+    "skipFact": "Próxima pista",
+    "previousFact": "Pista anterior",
+    "tryAgain": "Não é esse! Tenta outro.",
+    "correctTitle": "Você acertou!",
+    "revealTitle": "Era um...",
+    "next": "Próximo animal",
+    "backHome": "Voltar ao início",
+    "shortcuts": "Atalhos: ← pista anterior · → próxima pista · espaço ouvir · enter enviar"
+  },
+  "complete": {
+    "title": "Parabéns, você conheceu todos!",
+    "description": "Você acertou ou descobriu cada um dos animais. Quer recomeçar?",
+    "restart": "Brincar de novo"
+  },
+  "speech": {
+    "unsupported": "Seu navegador não consegue ler em voz alta, mas o jogo continua!"
+  }
+}
