@@ -1,4 +1,4 @@
-import { ref } from 'vue'
+import { ref, unref, watch } from 'vue'
 
 const PREFIX = 'safari-stars:seen:'
 
@@ -21,27 +21,36 @@ function readSet(locale) {
 function writeSet(locale, set) {
   if (typeof window === 'undefined') return
   try {
-    window.localStorage.setItem(
-      keyFor(locale),
-      JSON.stringify([...set]),
-    )
+    window.localStorage.setItem(keyFor(locale), JSON.stringify([...set]))
   } catch {
-    /* ignore quota / disabled storage */
+    /* ignore */
   }
 }
 
-export function useProgress(locale) {
-  const seen = ref(readSet(locale))
+export function useProgress(localeRef) {
+  const currentLocale = () => unref(localeRef) || 'pt-BR'
+  const seen = ref(readSet(currentLocale()))
+
+  if (typeof localeRef === 'object' && 'value' in localeRef) {
+    watch(
+      () => unref(localeRef),
+      (loc) => {
+        seen.value = readSet(loc)
+      },
+    )
+  }
 
   function markSeen(id) {
     if (seen.value.has(id)) return
-    seen.value.add(id)
-    writeSet(locale, seen.value)
+    const next = new Set(seen.value)
+    next.add(id)
+    seen.value = next
+    writeSet(currentLocale(), next)
   }
 
   function reset() {
     seen.value = new Set()
-    writeSet(locale, seen.value)
+    writeSet(currentLocale(), seen.value)
   }
 
   function has(id) {

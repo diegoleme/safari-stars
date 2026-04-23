@@ -1,0 +1,40 @@
+{
+  "app": {
+    "title": "Safari Stars",
+    "subtitle": "The animal quiz"
+  },
+  "home": {
+    "welcome": "Hi, explorer!",
+    "description": "You'll hear clues about a little animal. Type its name!",
+    "start": "Start",
+    "hint": "Tap start for your first clue"
+  },
+  "quiz": {
+    "factLabel": "Clue {current} of {total}",
+    "inputPlaceholder": "Type the animal's name...",
+    "submit": "Guess",
+    "listenAgain": "Listen again",
+    "skipFact": "Next clue",
+    "previousFact": "Previous clue",
+    "tryAgain": "Not this one! Try another.",
+    "correctTitle": "You got it!",
+    "revealTitle": "It was a...",
+    "next": "Next animal",
+    "backHome": "Back to start",
+    "shortcuts": "Shortcuts: ← previous clue · → next clue · space to listen · enter to submit"
+  },
+  "complete": {
+    "title": "Well done, you met them all!",
+    "description": "You guessed or discovered every animal. Want to start over?",
+    "restart": "Play again"
+  },
+  "language": {
+    "label": "Language",
+    "pt-BR": "Português",
+    "en": "English",
+    "es": "Español"
+  },
+  "speech": {
+    "unsupported": "Your browser can't read aloud, but the game still works!"
+  }
+}

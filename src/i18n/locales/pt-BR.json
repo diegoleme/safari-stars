@@ -28,6 +28,12 @@
     "description": "Você acertou ou descobriu cada um dos animais. Quer recomeçar?",
     "restart": "Brincar de novo"
   },
+  "language": {
+    "label": "Idioma",
+    "pt-BR": "Português",
+    "en": "English",
+    "es": "Español"
+  },
   "speech": {
     "unsupported": "Seu navegador não consegue ler em voz alta, mas o jogo continua!"
   }

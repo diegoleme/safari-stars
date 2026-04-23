@@ -2,18 +2,24 @@
 import { ref, computed, nextTick, onMounted, watch } from 'vue'
 import { useI18n } from 'vue-i18n'
 import QuizGame from './components/QuizGame.vue'
+import LanguageSwitcher from './components/LanguageSwitcher.vue'
 import animalsPtBR from './data/animals/pt-BR.json'
+import animalsEn from './data/animals/en.json'
+import animalsEs from './data/animals/es.json'
 import { useSpeech } from './composables/useSpeech.js'
+
+const DATASETS = {
+  'pt-BR': animalsPtBR,
+  en: animalsEn,
+  es: animalsEs,
+}
 
 const { t, locale } = useI18n()
 const { warmup } = useSpeech(locale.value)
 const started = ref(false)
 const startBtn = ref(null)
 
-const dataset = computed(() => {
-  if (locale.value === 'pt-BR') return animalsPtBR
-  return animalsPtBR
-})
+const dataset = computed(() => DATASETS[locale.value] ?? animalsPtBR)
 
 function start() {
   warmup()
@@ -26,7 +32,12 @@ function backHome() {
 }
 
 onMounted(() => {
+  if (typeof document !== 'undefined') document.documentElement.lang = locale.value
   startBtn.value?.focus()
+})
+
+watch(locale, (val) => {
+  if (typeof document !== 'undefined') document.documentElement.lang = val
 })
 
 watch(started, (val) => {
@@ -36,7 +47,9 @@ watch(started, (val) => {
 
 <template>
   <main class="min-h-full flex flex-col items-center px-4 py-6 sm:py-10">
-    <header class="w-full max-w-3xl flex items-center justify-between mb-6">
+    <header
+      class="w-full max-w-3xl flex items-center justify-between mb-6 gap-3"
+    >
       <div class="flex items-center gap-2">
         <span class="text-3xl sm:text-4xl anim-float inline-block">🦁</span>
         <div>
@@ -48,6 +61,7 @@ watch(started, (val) => {
           </p>
         </div>
       </div>
+      <LanguageSwitcher />
     </header>
 
     <section class="w-full max-w-3xl flex-1 flex items-stretch">

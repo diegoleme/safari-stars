@@ -1,4 +1,4 @@
-import { ref, onBeforeUnmount } from 'vue'
+import { ref, onBeforeUnmount, unref } from 'vue'
 
 const synthAvailable =
   typeof window !== 'undefined' && 'speechSynthesis' in window
@@ -18,24 +18,41 @@ if (synthAvailable) {
 }
 
 const SPEECH_OVERRIDES = {
-  méééé: 'mééé',
-  béééé: 'bééé',
-  muuu: 'muuu',
-  'có-có-ricó': 'có có ricó',
-  'au-au': 'au au',
-  sssss: 'sss',
-  zzzzz: 'zum zum zum',
-  zzzz: 'zum zum',
-  'pi-u': 'piu',
-  'bééé': 'bééé',
+  'pt-BR': {
+    méééé: 'mééé',
+    béééé: 'bééé',
+    muuu: 'muuu',
+    'có-có-ricó': 'có có ricó',
+    'au-au': 'au au',
+    sssss: 'sss',
+    zzzzz: 'zum zum zum',
+    zzzz: 'zum zum',
+    'pi-u': 'piu',
+  },
+  en: {
+    moooo: 'moo moo',
+    baaaa: 'baa baa',
+    'woof-woof': 'woof woof',
+    'quack-quack': 'quack quack',
+    buzzzz: 'buzz buzz',
+    hisssss: 'hiss hiss',
+  },
+  es: {
+    muuu: 'muu muu',
+    meee: 'mee mee',
+    guauguau: 'guau guau',
+    'cua-cua': 'cua cua',
+    kikirikí: 'ki ki ri ki',
+  },
 }
 
-export function toSpeech(text) {
+export function toSpeech(text, locale = 'pt-BR') {
   let out = String(text)
-  for (const [from, to] of Object.entries(SPEECH_OVERRIDES)) {
+  const overrides = SPEECH_OVERRIDES[locale] || {}
+  for (const [from, to] of Object.entries(overrides)) {
     out = out.replaceAll(from, to)
   }
-  out = out.replace(/([a-záàâãéêíóôõúç])\1{3,}/gi, '$1$1$1')
+  out = out.replace(/([a-záàâãéêíóôõúüñç])\1{3,}/gi, '$1$1$1')
   return out
 }
 
@@ -50,9 +67,13 @@ function pickVoice(locale) {
   )
 }
 
-export function useSpeech(locale = 'pt-BR') {
+export function useSpeech(localeRef) {
   const isSpeaking = ref(false)
   const supported = ref(synthAvailable)
+
+  function currentLocale() {
+    return unref(localeRef) || 'pt-BR'
+  }
 
   function cancel() {
     if (!synthAvailable) return
@@ -64,12 +85,13 @@ export function useSpeech(locale = 'pt-BR') {
     if (!synthAvailable) return
     const utter = new SpeechSynthesisUtterance('.')
     utter.volume = 0
-    utter.lang = locale
+    utter.lang = currentLocale()
     window.speechSynthesis.speak(utter)
   }
 
   function actuallySpeak(text, rate, pitch) {
-    const utter = new SpeechSynthesisUtterance(toSpeech(text))
+    const locale = currentLocale()
+    const utter = new SpeechSynthesisUtterance(toSpeech(text, locale))
     utter.lang = locale
     utter.rate = rate
     utter.pitch = pitch

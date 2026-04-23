@@ -12,9 +12,9 @@ const props = defineProps({
 const emit = defineEmits(['back'])
 
 const { t, locale } = useI18n()
-const { speak, cancel, supported } = useSpeech(locale.value)
+const { speak, cancel, supported } = useSpeech(locale)
 const { playSuccess, playWrong, playReveal, playComplete } = useSoundEffects()
-const { seen, markSeen, reset } = useProgress(locale.value)
+const { seen, markSeen, reset } = useProgress(locale)
 
 const pool = ref([])
 const current = ref(null)
@@ -186,10 +186,13 @@ onBeforeUnmount(() => {
   window.removeEventListener('keydown', onKeyDown)
 })
 
-watch(locale, () => {
-  buildPool()
-  pickNext()
-})
+watch(
+  () => props.dataset,
+  () => {
+    buildPool()
+    pickNext()
+  },
+)
 </script>
 
 <template>

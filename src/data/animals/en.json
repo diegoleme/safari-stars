@@ -1,0 +1,961 @@
+{
+  "locale": "en",
+  "animals": [
+    {
+      "id": "dog",
+      "emoji": "🐶",
+      "displayName": "dog",
+      "names": ["dog", "doggy", "puppy", "pup"],
+      "facts": [
+        "My sense of smell is a thousand times better than a human's.",
+        "I can learn to sit, shake paws, and fetch the ball.",
+        "People say I am the best friend of humans.",
+        "I wag my little tail when I am happy.",
+        "I go woof woof!"
+      ]
+    },
+    {
+      "id": "cat",
+      "emoji": "🐱",
+      "displayName": "cat",
+      "names": ["cat", "kitty", "kitten"],
+      "facts": [
+        "I see very well in the dark and almost always land on my feet.",
+        "I love climbing up to high places to watch everything.",
+        "I purr when I am happy.",
+        "I love napping and playing with balls of yarn.",
+        "I say meow!"
+      ]
+    },
+    {
+      "id": "mouse",
+      "emoji": "🐭",
+      "displayName": "mouse",
+      "names": ["mouse", "little mouse", "mousey"],
+      "facts": [
+        "My front teeth never stop growing.",
+        "I am tiny and I fit through little holes.",
+        "I love cheese and grains.",
+        "I look like Mickey from the cartoons.",
+        "I have a long thin tail."
+      ]
+    },
+    {
+      "id": "hamster",
+      "emoji": "🐹",
+      "displayName": "hamster",
+      "names": ["hamster"],
+      "facts": [
+        "I keep food in my huge cheeks.",
+        "I live in a little cage with sawdust and a wheel.",
+        "I am small and fluffy, like a chubby mouse.",
+        "I love to run on my wheel at night.",
+        "I am a fluffy pet that many kids love."
+      ]
+    },
+    {
+      "id": "rabbit",
+      "emoji": "🐰",
+      "displayName": "rabbit",
+      "names": ["rabbit", "bunny", "hare"],
+      "facts": [
+        "My back legs are very strong so I can jump far.",
+        "I have very long ears.",
+        "I love eating carrots.",
+        "I bring colored eggs on Easter.",
+        "I hop, hop, hop all the time!"
+      ]
+    },
+    {
+      "id": "fox",
+      "emoji": "🦊",
+      "displayName": "fox",
+      "names": ["fox"],
+      "facts": [
+        "People say I am the cleverest animal in the forest.",
+        "I have a very fluffy tail and a pointy snout.",
+        "I look like a little orange dog.",
+        "In The Little Prince, I become friends with the boy.",
+        "I am orange, clever, and I live in the forest."
+      ]
+    },
+    {
+      "id": "bear",
+      "emoji": "🐻",
+      "displayName": "bear",
+      "names": ["bear", "teddy"],
+      "facts": [
+        "I sleep through the whole winter in a den.",
+        "I am big and strong, and I love honey.",
+        "I catch fish in the river with my paw.",
+        "Pooh is the most famous one of us.",
+        "Many children hug me as a plush toy."
+      ]
+    },
+    {
+      "id": "panda",
+      "emoji": "🐼",
+      "displayName": "panda",
+      "names": ["panda", "giant panda"],
+      "facts": [
+        "I live in the mountains of China.",
+        "I eat bamboo all day long.",
+        "I am a kind of bear.",
+        "I have black patches around my eyes, like glasses.",
+        "I am black and white and very cute!"
+      ]
+    },
+    {
+      "id": "koala",
+      "emoji": "🐨",
+      "displayName": "koala",
+      "names": ["koala", "koala bear"],
+      "facts": [
+        "I carry my baby in a pouch, like a kangaroo.",
+        "I live in Australia.",
+        "I sleep more than twenty hours a day.",
+        "I only eat leaves from a tree called eucalyptus.",
+        "I live hugging the trunks of trees."
+      ]
+    },
+    {
+      "id": "tiger",
+      "emoji": "🐯",
+      "displayName": "tiger",
+      "names": ["tiger"],
+      "facts": [
+        "I am the biggest of all cats.",
+        "I hunt alone in the forest.",
+        "I am related to the cat, but much bigger.",
+        "I make a very loud roar.",
+        "I am orange with black stripes."
+      ]
+    },
+    {
+      "id": "lion",
+      "emoji": "🦁",
+      "displayName": "lion",
+      "names": ["lion", "lioness"],
+      "facts": [
+        "I live in the African savanna in groups called prides.",
+        "My roar can be heard very far away.",
+        "I am the king of the jungle.",
+        "I have a big fluffy mane on my head.",
+        "I am yellow and golden, a huge wild cat."
+      ]
+    },
+    {
+      "id": "cow",
+      "emoji": "🐮",
+      "displayName": "cow",
+      "names": ["cow", "bull", "calf"],
+      "facts": [
+        "I have four stomachs to digest the grass.",
+        "The milk you drink comes from me.",
+        "I live on the farm and graze all day.",
+        "I say moooo!",
+        "I am usually white with black patches."
+      ]
+    },
+    {
+      "id": "pig",
+      "emoji": "🐷",
+      "displayName": "pig",
+      "names": ["pig", "piggy", "piglet"],
+      "facts": [
+        "I am one of the smartest animals on the farm.",
+        "I love taking mud baths to cool down.",
+        "I live in a pigpen.",
+        "In the three little pigs story, I build a house.",
+        "I am pink, chubby, and I say oink oink!"
+      ]
+    },
+    {
+      "id": "frog",
+      "emoji": "🐸",
+      "displayName": "frog",
+      "names": ["frog", "toad"],
+      "facts": [
+        "When I am born, I am a tadpole and live in the water.",
+        "My sticky tongue catches little mosquitoes in the air.",
+        "I have big legs and I jump far.",
+        "In a fairy tale, I turn into a prince with a kiss.",
+        "I am green and I say ribbit!"
+      ]
+    },
+    {
+      "id": "monkey",
+      "emoji": "🐵",
+      "displayName": "monkey",
+      "names": ["monkey", "little monkey"],
+      "facts": [
+        "I use my hands and feet to grab things.",
+        "I live in the trees of the forest.",
+        "I jump from branch to branch.",
+        "I love eating bananas!",
+        "I am furry and I make lots of funny faces."
+      ]
+    },
+    {
+      "id": "chicken",
+      "emoji": "🐔",
+      "displayName": "chicken",
+      "names": ["chicken", "hen", "rooster"],
+      "facts": [
+        "I lay little eggs every day.",
+        "I have feathers, but I do not fly very high.",
+        "I live in the chicken coop on the farm.",
+        "I eat worms and corn scratching the ground.",
+        "I say cock-a-doodle-doo!"
+      ]
+    },
+    {
+      "id": "penguin",
+      "emoji": "🐧",
+      "displayName": "penguin",
+      "names": ["penguin"],
+      "facts": [
+        "I live in very cold places like Antarctica.",
+        "I have feathers but I cannot fly.",
+        "I swim super fast in the sea to catch fish.",
+        "I walk waddling side to side.",
+        "I am black and white, like I am wearing a tuxedo."
+      ]
+    },
+    {
+      "id": "duck",
+      "emoji": "🦆",
+      "displayName": "duck",
+      "names": ["duck", "duckling"],
+      "facts": [
+        "My feathers keep the water away.",
+        "My feet are like little paddles for swimming.",
+        "I live near lakes and ponds.",
+        "My beak is flat and yellow.",
+        "I say quack quack!"
+      ]
+    },
+    {
+      "id": "eagle",
+      "emoji": "🦅",
+      "displayName": "eagle",
+      "names": ["eagle"],
+      "facts": [
+        "I can see prey far below even while flying very high.",
+        "My beak and claws are very sharp.",
+        "I hunt other animals from the sky.",
+        "I am the symbol of some countries and sports teams.",
+        "I am a big strong bird, queen of the sky."
+      ]
+    },
+    {
+      "id": "owl",
+      "emoji": "🦉",
+      "displayName": "owl",
+      "names": ["owl"],
+      "facts": [
+        "I can turn my head almost all the way around.",
+        "I am the symbol of wisdom.",
+        "I hunt at night while everyone sleeps.",
+        "I deliver letters to Harry Potter.",
+        "I have big round eyes and I say hoo hoo."
+      ]
+    },
+    {
+      "id": "bat",
+      "emoji": "🦇",
+      "displayName": "bat",
+      "names": ["bat"],
+      "facts": [
+        "I use sound to see in the dark.",
+        "I am the only mammal that really flies.",
+        "I sleep upside down.",
+        "I only come out to fly at night.",
+        "Batman dresses up like me!"
+      ]
+    },
+    {
+      "id": "wolf",
+      "emoji": "🐺",
+      "displayName": "wolf",
+      "names": ["wolf"],
+      "facts": [
+        "I live with my family in a pack.",
+        "I howl at the full moon at night.",
+        "I look like a wild dog.",
+        "In the story, I blow down the three pigs' house.",
+        "The big bad wolf tries to catch Little Red Riding Hood."
+      ]
+    },
+    {
+      "id": "boar",
+      "emoji": "🐗",
+      "displayName": "wild boar",
+      "names": ["boar", "wild boar", "wild pig"],
+      "facts": [
+        "I am the wild and hairy cousin of the pig.",
+        "I have sharp tusks that stick out of my mouth.",
+        "I live in the forest and dig the ground with my snout.",
+        "I love to play in the mud, just like the pig.",
+        "I look like a pig, but hairy and wild."
+      ]
+    },
+    {
+      "id": "horse",
+      "emoji": "🐴",
+      "displayName": "horse",
+      "names": ["horse", "pony", "mare"],
+      "facts": [
+        "I sleep standing up most of the time.",
+        "I run very fast with my four legs.",
+        "I have a beautiful mane on my neck.",
+        "I carry people on my back.",
+        "I say neigh and clip-clop when I walk!"
+      ]
+    },
+    {
+      "id": "bee",
+      "emoji": "🐝",
+      "displayName": "bee",
+      "names": ["bee", "honeybee"],
+      "facts": [
+        "I help pollinate the flowers around us.",
+        "I live in a hive with my friends.",
+        "I make the honey that you eat.",
+        "I have yellow and black stripes.",
+        "I fly and say buzz buzz!"
+      ]
+    },
+    {
+      "id": "caterpillar",
+      "emoji": "🐛",
+      "displayName": "caterpillar",
+      "names": ["caterpillar"],
+      "facts": [
+        "I will turn into a butterfly when I grow up.",
+        "I spend the day eating little leaves.",
+        "My body is long and full of little legs.",
+        "I wrap myself in a cocoon before I change.",
+        "I am green and I crawl slowly on the leaves."
+      ]
+    },
+    {
+      "id": "butterfly",
+      "emoji": "🦋",
+      "displayName": "butterfly",
+      "names": ["butterfly"],
+      "facts": [
+        "Before being like this, I was a caterpillar in a cocoon.",
+        "My wings are colorful and full of patterns.",
+        "I land on flowers to drink the nectar.",
+        "I fly from flower to flower in the garden.",
+        "I am very pretty with my colorful wings!"
+      ]
+    },
+    {
+      "id": "snail",
+      "emoji": "🐌",
+      "displayName": "snail",
+      "names": ["snail", "slug"],
+      "facts": [
+        "I leave a shiny trail wherever I go.",
+        "I carry my little house on my back.",
+        "My eyes are at the tip of two antennas.",
+        "I come out a lot after the rain.",
+        "I am the slowest animal in the world."
+      ]
+    },
+    {
+      "id": "ladybug",
+      "emoji": "🐞",
+      "displayName": "ladybug",
+      "names": ["ladybug", "ladybird"],
+      "facts": [
+        "I eat aphids and help the garden stay healthy.",
+        "I am tiny and round.",
+        "My wings hide under a little shell.",
+        "People say I bring good luck!",
+        "I am red with little black dots."
+      ]
+    },
+    {
+      "id": "ant",
+      "emoji": "🐜",
+      "displayName": "ant",
+      "names": ["ant"],
+      "facts": [
+        "I can carry things much heavier than me.",
+        "I walk in a line with my friends.",
+        "I live in an anthill under the ground.",
+        "I love carrying bread crumbs and sugar.",
+        "I am tiny and black."
+      ]
+    },
+    {
+      "id": "cricket",
+      "emoji": "🦗",
+      "displayName": "cricket",
+      "names": ["cricket"],
+      "facts": [
+        "I make music by rubbing my wings.",
+        "In Pinocchio, I am his conscience.",
+        "I sing more when the night is warm.",
+        "I jump high like a grasshopper.",
+        "I chirp at night: cri cri cri."
+      ]
+    },
+    {
+      "id": "spider",
+      "emoji": "🕷️",
+      "displayName": "spider",
+      "names": ["spider"],
+      "facts": [
+        "I have eight legs.",
+        "I weave a sticky web to catch little bugs.",
+        "I am not an insect, I am an arachnid.",
+        "A hero uses my name and climbs walls.",
+        "The nursery rhyme says I climb up the waterspout."
+      ]
+    },
+    {
+      "id": "scorpion",
+      "emoji": "🦂",
+      "displayName": "scorpion",
+      "names": ["scorpion"],
+      "facts": [
+        "I have a stinger with venom at the tip of my tail.",
+        "I have two pincers in the front, like a crab.",
+        "I am a cousin of the spider.",
+        "I hide under rocks and bricks.",
+        "I am one of the zodiac signs too."
+      ]
+    },
+    {
+      "id": "turtle",
+      "emoji": "🐢",
+      "displayName": "turtle",
+      "names": ["turtle", "tortoise"],
+      "facts": [
+        "I can live for more than a hundred years.",
+        "I carry my little house on my shell.",
+        "I walk very slowly.",
+        "Some of us live in the sea and others on land.",
+        "In the fable, I win the race against the hare."
+      ]
+    },
+    {
+      "id": "snake",
+      "emoji": "🐍",
+      "displayName": "snake",
+      "names": ["snake", "serpent"],
+      "facts": [
+        "I smell with my forked tongue.",
+        "I have no legs and I slide on the ground.",
+        "I shed my skin when I grow.",
+        "Some of us have venom in our fangs.",
+        "I am long and I say hiss hiss!"
+      ]
+    },
+    {
+      "id": "lizard",
+      "emoji": "🦎",
+      "displayName": "lizard",
+      "names": ["lizard", "gecko", "chameleon"],
+      "facts": [
+        "If someone grabs my tail, it falls off and a new one grows.",
+        "I climb walls and ceilings.",
+        "I eat flies and mosquitoes.",
+        "I am a cousin of the snake, but I have legs.",
+        "I show up on the walls of the house in the summer."
+      ]
+    },
+    {
+      "id": "trex",
+      "emoji": "🦖",
+      "displayName": "tyrannosaurus rex",
+      "names": [
+        "tyrannosaurus",
+        "tyrannosaurus rex",
+        "t-rex",
+        "trex",
+        "dinosaur",
+        "rex"
+      ],
+      "facts": [
+        "I lived more than sixty-five million years ago.",
+        "My arms were very tiny.",
+        "I had huge and sharp teeth.",
+        "I was a hunter dinosaur.",
+        "I appear in the Jurassic Park movies!"
+      ]
+    },
+    {
+      "id": "octopus",
+      "emoji": "🐙",
+      "displayName": "octopus",
+      "names": ["octopus"],
+      "facts": [
+        "I have three hearts and my blood is blue.",
+        "I can change color to hide.",
+        "I have eight arms full of suction cups.",
+        "I live at the bottom of the sea.",
+        "I squirt black ink when I am scared."
+      ]
+    },
+    {
+      "id": "squid",
+      "emoji": "🦑",
+      "displayName": "squid",
+      "names": ["squid"],
+      "facts": [
+        "I move in the sea by pushing water backwards.",
+        "I have ten tentacles.",
+        "I squirt ink like the octopus to escape.",
+        "I look like the octopus, but longer.",
+        "I show up a lot in sushi!"
+      ]
+    },
+    {
+      "id": "crab",
+      "emoji": "🦀",
+      "displayName": "crab",
+      "names": ["crab"],
+      "facts": [
+        "I change my hard shell when I grow.",
+        "I have two strong pincers in the front.",
+        "I walk sideways on the sand.",
+        "I live on the beach and in the mangrove.",
+        "I am red or orange."
+      ]
+    },
+    {
+      "id": "shrimp",
+      "emoji": "🦐",
+      "displayName": "shrimp",
+      "names": ["shrimp", "prawn"],
+      "facts": [
+        "I move backwards by folding my little tail.",
+        "I am small and I live in the sea.",
+        "I turn red when I am cooked.",
+        "Many people eat me in pasta and stews.",
+        "I am a tiny pink sea creature."
+      ]
+    },
+    {
+      "id": "lobster",
+      "emoji": "🦞",
+      "displayName": "lobster",
+      "names": ["lobster"],
+      "facts": [
+        "I can live for more than a hundred years at the bottom of the sea.",
+        "I look like a big shrimp.",
+        "I have two huge pincers.",
+        "I turn red when I am cooked.",
+        "I am a fancy dish at restaurants."
+      ]
+    },
+    {
+      "id": "pufferfish",
+      "emoji": "🐡",
+      "displayName": "pufferfish",
+      "names": ["pufferfish", "puffer", "balloon fish"],
+      "facts": [
+        "When I get scared, I fill up with air like a ball.",
+        "After I puff up, I am covered in spikes.",
+        "I am a little sea fish.",
+        "I look like a ball with eyes when I puff up.",
+        "I turn into a spiky ball when I am scared."
+      ]
+    },
+    {
+      "id": "fish",
+      "emoji": "🐠",
+      "displayName": "fish",
+      "names": ["fish", "tropical fish"],
+      "facts": [
+        "I breathe under water with openings called gills.",
+        "I live in aquariums and colorful reefs.",
+        "I have scales on my whole body.",
+        "I swim with my fins.",
+        "I am very colorful and I live in the water."
+      ]
+    },
+    {
+      "id": "dolphin",
+      "emoji": "🐬",
+      "displayName": "dolphin",
+      "names": ["dolphin"],
+      "facts": [
+        "I am very smart and I talk in clicks and whistles.",
+        "I breathe through a hole on top of my head.",
+        "I am a mammal that lives in the sea.",
+        "I love to play and jump out of the water.",
+        "I smile and swim next to boats at the beach."
+      ]
+    },
+    {
+      "id": "whale",
+      "emoji": "🐳",
+      "displayName": "whale",
+      "names": ["whale"],
+      "facts": [
+        "I am the biggest animal on the planet.",
+        "I am not a fish, I am a mammal.",
+        "I shoot a jet of water through the hole on my head.",
+        "I sing long songs under the water.",
+        "I am huge and I live in the ocean."
+      ]
+    },
+    {
+      "id": "shark",
+      "emoji": "🦈",
+      "displayName": "shark",
+      "names": ["shark"],
+      "facts": [
+        "My teeth fall out and new ones grow my whole life.",
+        "I can smell a drop of blood from very far away.",
+        "My fin shows up above the water when I swim.",
+        "I am the most famous hunter of the sea.",
+        "I have many sharp teeth and I scare people in the movie!"
+      ]
+    },
+    {
+      "id": "crocodile",
+      "emoji": "🐊",
+      "displayName": "crocodile",
+      "names": ["crocodile", "alligator", "croc"],
+      "facts": [
+        "My teeth fall out and new ones grow my whole life.",
+        "I stay still in the water with only my eyes out.",
+        "My skin is tough like leather and my snout is long.",
+        "I open a big mouth full of teeth.",
+        "I am green and I look like a huge lizard."
+      ]
+    },
+    {
+      "id": "leopard",
+      "emoji": "🐆",
+      "displayName": "leopard",
+      "names": ["leopard", "jaguar"],
+      "facts": [
+        "I drag my food up a tree to eat in peace.",
+        "I am a very fast and silent hunter.",
+        "I look like the tiger and the lion.",
+        "I am a yellow wild cat with black spots.",
+        "I look like a huge cat covered in spots."
+      ]
+    },
+    {
+      "id": "zebra",
+      "emoji": "🦓",
+      "displayName": "zebra",
+      "names": ["zebra"],
+      "facts": [
+        "My stripes are unique, like human fingerprints.",
+        "I am related to the horse.",
+        "I live in the African savanna in groups.",
+        "I have a mane standing up on my neck.",
+        "I am black and white, all stripy."
+      ]
+    },
+    {
+      "id": "gorilla",
+      "emoji": "🦍",
+      "displayName": "gorilla",
+      "names": ["gorilla"],
+      "facts": [
+        "I beat my chest when I want to show who is boss.",
+        "I am the biggest monkey in the world.",
+        "I live in the forests of Africa.",
+        "I walk leaning on the knuckles of my hands.",
+        "I am a big black strong ape."
+      ]
+    },
+    {
+      "id": "orangutan",
+      "emoji": "🦧",
+      "displayName": "orangutan",
+      "names": ["orangutan", "orang-utan"],
+      "facts": [
+        "My name means 'man of the forest'.",
+        "My arms are very long for swinging on the trees.",
+        "I live in the forests of Asia.",
+        "I build a new bed every day up high.",
+        "I am a big orange ape."
+      ]
+    },
+    {
+      "id": "elephant",
+      "emoji": "🐘",
+      "displayName": "elephant",
+      "names": ["elephant"],
+      "facts": [
+        "I can pick up tiny things with the tip of my trunk.",
+        "I have a great memory and I do not forget.",
+        "I am the biggest animal on land.",
+        "My ears are huge and help me cool down.",
+        "I have a long trunk and two big tusks."
+      ]
+    },
+    {
+      "id": "hippo",
+      "emoji": "🦛",
+      "displayName": "hippopotamus",
+      "names": ["hippo", "hippopotamus"],
+      "facts": [
+        "I spend the day in the water, only my eyes sticking out.",
+        "My skin sweats a pink liquid to protect me from the sun.",
+        "I have a huge mouth that opens really wide.",
+        "I live in African rivers and I am very big.",
+        "I am chubby, gray, and I live in the river."
+      ]
+    },
+    {
+      "id": "rhino",
+      "emoji": "🦏",
+      "displayName": "rhinoceros",
+      "names": ["rhino", "rhinoceros"],
+      "facts": [
+        "My horn is made of the same stuff as your nails.",
+        "I have one or two horns on my snout.",
+        "My skin is thick like armor.",
+        "I am heavy and big, a cousin of the horse.",
+        "I have a huge horn on the tip of my nose."
+      ]
+    },
+    {
+      "id": "camel",
+      "emoji": "🐪",
+      "displayName": "camel",
+      "names": ["camel", "dromedary"],
+      "facts": [
+        "I can go many days without drinking water.",
+        "I store fat in my hump so I do not go hungry.",
+        "I live in the desert.",
+        "I carry people and things on my back.",
+        "I have a hump on my back!"
+      ]
+    },
+    {
+      "id": "giraffe",
+      "emoji": "🦒",
+      "displayName": "giraffe",
+      "names": ["giraffe"],
+      "facts": [
+        "My tongue is blue and very long.",
+        "I am the tallest animal in the world.",
+        "I eat the leaves high up in the trees.",
+        "I am yellow with brown patches.",
+        "I have a very, very long neck!"
+      ]
+    },
+    {
+      "id": "kangaroo",
+      "emoji": "🦘",
+      "displayName": "kangaroo",
+      "names": ["kangaroo"],
+      "facts": [
+        "My baby lives in a pouch on my belly.",
+        "I live in Australia.",
+        "I have very strong back legs.",
+        "I jump really far.",
+        "I carry my baby in a pouch and I jump all the time."
+      ]
+    },
+    {
+      "id": "sheep",
+      "emoji": "🐑",
+      "displayName": "sheep",
+      "names": ["sheep", "lamb", "ram"],
+      "facts": [
+        "The wool in winter coats comes from my fur.",
+        "I live on the farm in groups called flocks.",
+        "I get sheared once a year.",
+        "When people can't sleep, they count me jumping the fence.",
+        "I am very fluffy and I say baa!"
+      ]
+    },
+    {
+      "id": "goat",
+      "emoji": "🐐",
+      "displayName": "goat",
+      "names": ["goat", "billy goat"],
+      "facts": [
+        "I can climb up very steep rocks.",
+        "I eat almost anything, even pieces of clothes!",
+        "My milk is used to make cheese.",
+        "I have a little beard on my chin.",
+        "I have two horns and I say meh meh!"
+      ]
+    },
+    {
+      "id": "deer",
+      "emoji": "🦌",
+      "displayName": "deer",
+      "names": ["deer", "reindeer", "elk"],
+      "facts": [
+        "My antlers fall off and grow back every year.",
+        "I run very fast through the forest.",
+        "My antlers look like tree branches.",
+        "My cousin the reindeer pulls Santa's sleigh.",
+        "I look like a Bambi from the forest."
+      ]
+    },
+    {
+      "id": "turkey",
+      "emoji": "🦃",
+      "displayName": "turkey",
+      "names": ["turkey"],
+      "facts": [
+        "I spread my tail feathers like a fan.",
+        "I have a red flap hanging on my head.",
+        "I am bigger than a chicken.",
+        "I am the famous Thanksgiving and Christmas dish.",
+        "I say gobble gobble!"
+      ]
+    },
+    {
+      "id": "peacock",
+      "emoji": "🦚",
+      "displayName": "peacock",
+      "names": ["peacock"],
+      "facts": [
+        "My tail feathers have patterns that look like little eyes.",
+        "I open a huge tail like a fan.",
+        "I am a very beautiful bird.",
+        "I am full of blue, green, and golden colors.",
+        "My tail opens up like a big colorful fan."
+      ]
+    },
+    {
+      "id": "parrot",
+      "emoji": "🦜",
+      "displayName": "parrot",
+      "names": ["parrot", "macaw", "parakeet"],
+      "facts": [
+        "I use my strong beak like a third foot.",
+        "I repeat words that people say.",
+        "I am a very colorful bird.",
+        "I love eating little fruits.",
+        "I say hi and make funny little screams."
+      ]
+    },
+    {
+      "id": "swan",
+      "emoji": "🦢",
+      "displayName": "swan",
+      "names": ["swan"],
+      "facts": [
+        "I make a heart shape when I join necks with my partner.",
+        "I have a long S-shaped neck.",
+        "I swim elegantly on the lake.",
+        "In the ugly duckling story, I become one of these at the end.",
+        "I am a pretty white bird."
+      ]
+    },
+    {
+      "id": "flamingo",
+      "emoji": "🦩",
+      "displayName": "flamingo",
+      "names": ["flamingo"],
+      "facts": [
+        "I am pink because of what I eat.",
+        "I sleep standing on just one leg.",
+        "I have very long thin legs.",
+        "I live in groups in shallow lagoons.",
+        "I am a pretty pink bird!"
+      ]
+    },
+    {
+      "id": "dove",
+      "emoji": "🕊️",
+      "displayName": "dove",
+      "names": ["dove", "pigeon"],
+      "facts": [
+        "Long ago, I used to carry letters for people.",
+        "I am the symbol of peace.",
+        "I am the little bird that shows up in city squares.",
+        "I eat corn and little seeds.",
+        "I am white and I show up at weddings."
+      ]
+    },
+    {
+      "id": "raccoon",
+      "emoji": "🦝",
+      "displayName": "raccoon",
+      "names": ["raccoon"],
+      "facts": [
+        "I wash my food in water before I eat it.",
+        "I come out at night and I play in the trash.",
+        "My tail has black and white stripes.",
+        "I look like a bandit because I have a black mask on my eyes.",
+        "I am cute and I mess with everything I see."
+      ]
+    },
+    {
+      "id": "skunk",
+      "emoji": "🦨",
+      "displayName": "skunk",
+      "names": ["skunk"],
+      "facts": [
+        "When I get scared, I spray a very stinky smell.",
+        "I am black with a big white stripe on my back.",
+        "My tail is really fluffy.",
+        "I come out at night to look for food.",
+        "I am famous for my smelly stink!"
+      ]
+    },
+    {
+      "id": "otter",
+      "emoji": "🦦",
+      "displayName": "otter",
+      "names": ["otter"],
+      "facts": [
+        "I hold hands with my friend when I sleep in the water.",
+        "I break shells using a little rock on my belly.",
+        "I live in rivers and in the sea.",
+        "I swim and dive really well.",
+        "I look like a furry little seal."
+      ]
+    },
+    {
+      "id": "sloth",
+      "emoji": "🦥",
+      "displayName": "sloth",
+      "names": ["sloth"],
+      "facts": [
+        "I am the slowest animal in the world.",
+        "I live in the forest hanging on a branch.",
+        "Sometimes green moss grows on my fur.",
+        "I sleep almost all day.",
+        "I am cute and I do everything very slowly."
+      ]
+    },
+    {
+      "id": "squirrel",
+      "emoji": "🐿️",
+      "displayName": "squirrel",
+      "names": ["squirrel"],
+      "facts": [
+        "I bury nuts and seeds to keep for winter.",
+        "I climb trees and jump from branch to branch.",
+        "My tail is big and very fluffy.",
+        "I love eating nuts and acorns.",
+        "In Ice Age, I am the one chasing the acorn!"
+      ]
+    },
+    {
+      "id": "hedgehog",
+      "emoji": "🦔",
+      "displayName": "hedgehog",
+      "names": ["hedgehog"],
+      "facts": [
+        "When I get scared, I roll up into a little ball.",
+        "My body is full of spikes.",
+        "I am tiny and I look like a spiky little mouse.",
+        "I eat little beetles and worms at night.",
+        "I am like a living cactus with spikes all over."
+      ]
+    }
+  ]
+}
