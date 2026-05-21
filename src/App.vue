@@ -46,17 +46,17 @@ watch(started, (val) => {
 </script>
 
 <template>
-  <main class="min-h-full flex flex-col items-center px-4 py-6 sm:py-10">
+  <main class="min-h-full flex flex-col items-center px-3 sm:px-4 py-3 sm:py-10">
     <header
-      class="w-full max-w-3xl flex items-center justify-between mb-6 gap-3"
+      class="w-full max-w-3xl flex items-center justify-between mb-3 sm:mb-6 gap-3"
     >
       <div class="flex items-center gap-2">
-        <span class="text-3xl sm:text-4xl anim-float inline-block">🦁</span>
+        <span class="text-2xl sm:text-4xl anim-float inline-block">🦁</span>
         <div>
-          <h1 class="text-xl sm:text-2xl font-black text-jungle-700 leading-none">
+          <h1 class="text-lg sm:text-2xl font-black text-jungle-700 leading-none">
             {{ t('app.title') }}
           </h1>
-          <p class="text-xs sm:text-sm text-amber-800/70">
+          <p class="hidden sm:block text-xs sm:text-sm text-amber-800/70">
             {{ t('app.subtitle') }}
           </p>
         </div>

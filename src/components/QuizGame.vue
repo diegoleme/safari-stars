@@ -197,7 +197,7 @@ watch(
 
 <template>
   <div
-    class="w-full bg-white/80 backdrop-blur rounded-3xl shadow-xl p-5 sm:p-8 flex flex-col gap-5"
+    class="w-full bg-white/80 backdrop-blur rounded-3xl shadow-xl p-3 sm:p-8 flex flex-col gap-3 sm:gap-5"
   >
     <div class="flex items-center justify-between">
       <button
@@ -222,38 +222,42 @@ watch(
     <template v-if="status === 'guessing' && current">
       <div
         :key="factIndex"
-        class="anim-bounce-in bg-gradient-to-br from-sun-300 to-amber-200 rounded-2xl p-6 sm:p-8 min-h-[180px] flex items-center justify-center text-center shadow-inner"
+        class="anim-bounce-in bg-gradient-to-br from-sun-300 to-amber-200 rounded-2xl p-4 sm:p-8 sm:min-h-[180px] flex items-center justify-center text-center shadow-inner"
       >
-        <p class="text-2xl sm:text-3xl font-bold text-amber-900 leading-snug">
+        <p class="text-xl sm:text-3xl font-bold text-amber-900 leading-snug">
           {{ currentFact }}
         </p>
       </div>
 
-      <div class="flex gap-2 justify-center flex-wrap">
+      <div class="flex gap-2 justify-center">
         <button
-          class="px-4 py-2 rounded-full bg-amber-100 text-amber-800 font-bold border-2 border-amber-300 hover:bg-amber-200 transition disabled:opacity-40 disabled:cursor-not-allowed"
+          class="px-3 sm:px-4 py-1.5 sm:py-2 text-sm sm:text-base rounded-full bg-amber-100 text-amber-800 font-bold border-2 border-amber-300 hover:bg-amber-200 transition disabled:opacity-40 disabled:cursor-not-allowed"
+          :aria-label="t('quiz.previousFact')"
           :disabled="factIndex === 0"
           @click="previousFact"
         >
-          ← {{ t('quiz.previousFact') }}
+          <span class="sm:hidden">←</span>
+          <span class="hidden sm:inline">← {{ t('quiz.previousFact') }}</span>
         </button>
         <button
-          class="px-4 py-2 rounded-full bg-jungle-500 text-white font-bold shadow hover:scale-105 transition active:scale-95 flex items-center gap-2"
+          class="px-3 sm:px-4 py-1.5 sm:py-2 text-sm sm:text-base rounded-full bg-jungle-500 text-white font-bold shadow hover:scale-105 transition active:scale-95 flex items-center gap-2"
           @click="listenAgain"
         >
           🔊 {{ t('quiz.listenAgain') }}
         </button>
         <button
-          class="px-4 py-2 rounded-full bg-amber-100 text-amber-800 font-bold border-2 border-amber-300 hover:bg-amber-200 transition disabled:opacity-40 disabled:cursor-not-allowed"
+          class="px-3 sm:px-4 py-1.5 sm:py-2 text-sm sm:text-base rounded-full bg-amber-100 text-amber-800 font-bold border-2 border-amber-300 hover:bg-amber-200 transition disabled:opacity-40 disabled:cursor-not-allowed"
+          :aria-label="t('quiz.skipFact')"
           :disabled="factIndex + 1 >= totalFacts"
           @click="skipFact"
         >
-          {{ t('quiz.skipFact') }} →
+          <span class="sm:hidden">→</span>
+          <span class="hidden sm:inline">{{ t('quiz.skipFact') }} →</span>
         </button>
       </div>
 
       <form
-        class="flex flex-col sm:flex-row gap-3 items-stretch"
+        class="flex flex-row gap-2 sm:gap-3 items-stretch"
         @submit.prevent="submitGuess"
       >
         <input
@@ -267,7 +271,7 @@ watch(
           spellcheck="false"
           :placeholder="t('quiz.inputPlaceholder')"
           :class="[
-            'flex-1 text-2xl sm:text-3xl text-center font-bold px-5 py-4 rounded-2xl border-4 bg-white focus:outline-none transition-colors',
+            'flex-1 min-w-0 text-xl sm:text-3xl text-center font-bold px-3 sm:px-5 py-3 sm:py-4 rounded-2xl border-4 bg-white focus:outline-none transition-colors',
             isShaking
               ? 'anim-shake border-red-400'
               : 'border-jungle-500/40 focus:border-jungle-500',
@@ -275,16 +279,18 @@ watch(
         />
         <button
           type="submit"
-          class="px-6 py-4 text-xl font-black rounded-2xl bg-sun-500 text-white shadow hover:scale-105 transition active:scale-95 disabled:opacity-50"
+          class="shrink-0 px-4 sm:px-6 py-3 sm:py-4 text-lg sm:text-xl font-black rounded-2xl bg-sun-500 text-white shadow hover:scale-105 transition active:scale-95 disabled:opacity-50"
+          :aria-label="t('quiz.submit')"
           :disabled="!guess.trim()"
         >
-          ✨ {{ t('quiz.submit') }}
+          <span class="sm:hidden">✨</span>
+          <span class="hidden sm:inline">✨ {{ t('quiz.submit') }}</span>
         </button>
       </form>
 
       <p
         v-if="errorMessage"
-        class="text-center text-red-600 font-bold text-lg anim-bounce-in"
+        class="text-center text-red-600 font-bold text-base sm:text-lg anim-bounce-in"
       >
         ❌ {{ errorMessage }}
       </p>
