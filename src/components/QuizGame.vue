@@ -102,13 +102,16 @@ function submitGuess() {
   triggerWrongFeedback()
   if (factIndex.value + 1 < totalFacts.value) {
     goToFact(factIndex.value + 1)
-  } else {
-    cancel()
-    status.value = 'reveal'
-    markSeen(current.value.id)
-    playReveal()
-    speak(current.value.displayName)
   }
+}
+
+function revealAnswer() {
+  if (!current.value || status.value !== 'guessing') return
+  cancel()
+  status.value = 'reveal'
+  markSeen(current.value.id)
+  playReveal()
+  speak(current.value.displayName)
 }
 
 function skipFact() {
@@ -294,6 +297,14 @@ watch(
       >
         ❌ {{ errorMessage }}
       </p>
+
+      <button
+        type="button"
+        class="self-center text-sm sm:text-base font-bold text-amber-800/70 hover:text-amber-900 underline underline-offset-4 decoration-dashed"
+        @click="revealAnswer"
+      >
+        🙈 {{ t('quiz.revealAnswer') }}
+      </button>
 
       <p class="hidden sm:block text-xs text-center text-amber-800/60">
         {{ t('quiz.shortcuts') }}

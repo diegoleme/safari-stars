@@ -17,6 +17,7 @@
     "skipFact": "Next clue",
     "previousFact": "Previous clue",
     "tryAgain": "Not this one! Try another.",
+    "revealAnswer": "Show answer",
     "correctTitle": "You got it!",
     "revealTitle": "It was a...",
     "next": "Next animal",
