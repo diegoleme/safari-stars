@@ -18,6 +18,7 @@ const { seen, markSeen, reset } = useProgress(locale)
 
 const pool = ref([])
 const current = ref(null)
+const currentFacts = ref([])
 const factIndex = ref(0)
 const guess = ref('')
 const status = ref('guessing')
@@ -45,6 +46,7 @@ function pickNext() {
     return
   }
   current.value = pool.value[0]
+  currentFacts.value = [...current.value.facts].sort(() => Math.random() - 0.5)
   factIndex.value = 0
   guess.value = ''
   errorMessage.value = ''
@@ -55,10 +57,8 @@ function pickNext() {
   })
 }
 
-const totalFacts = computed(() => current.value?.facts.length ?? 0)
-const currentFact = computed(() =>
-  current.value ? current.value.facts[factIndex.value] : '',
-)
+const totalFacts = computed(() => currentFacts.value.length)
+const currentFact = computed(() => currentFacts.value[factIndex.value] ?? '')
 
 function speakCurrentFact() {
   if (currentFact.value) speak(currentFact.value)
