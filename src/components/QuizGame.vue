@@ -286,8 +286,8 @@ watch(
           :aria-label="t('quiz.submit')"
           :disabled="!guess.trim()"
         >
-          <span class="sm:hidden">✨</span>
-          <span class="hidden sm:inline">✨ {{ t('quiz.submit') }}</span>
+          <span class="sm:hidden">➡️</span>
+          <span class="hidden sm:inline">➡️ {{ t('quiz.submit') }}</span>
         </button>
       </form>
 
